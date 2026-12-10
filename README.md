@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/susertux/fernweh"><img src="assets/fernweh-banner.svg" alt="Fernweh" width="640"></a>
+  <a href="https://github.com/susertux/fernweh"><img src="assets/fernweh-banner.svg" alt="Fernweh" width="560"></a>
 </p>
 
 ## Fernweh — Reise-Countdown fürs Home-Screen-Widget
@@ -25,11 +25,11 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 - **Reproducible Builds**: CI-Release und lokaler Build bit-identical verifiziert; signierte APKs bei jedem GitHub-Release
 
 <p align="center">
-  <a href="https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/store/screenshots/phone-de.png" width="250" alt="Fernweh Screenshot (Phone, Android 17)"></a>
+  <a href="https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/store/screenshots/phone/01-list.png" width="250" alt="Fernweh Screenshot (Phone, Android 17)"></a>
 </p>
 - Updates automatisch via Obtainium: Button oben oder Deep-Link `obtainium://add/https://github.com/susertux/fernweh`
 
-👉 **[App-Repository: github.com/susertux/fernweh](https://github.com/susertux/fernweh)** — Doku, Releases, Source, Roadmap (F-Droid / IzzyOnDroid / Play geplant)
+👉 **[App-Repository: github.com/susertux/fernweh](https://github.com/susertux/fernweh)** — Doku, Releases, Source, Roadmap (Google Play geplant)
 
 ## Weitere Projekte
 
