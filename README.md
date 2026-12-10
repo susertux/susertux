@@ -29,7 +29,7 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 </p>
 - Updates automatisch via Obtainium: Button oben oder Deep-Link `obtainium://add/https://github.com/susertux/fernweh`
 
-👉 **[App-Repository: github.com/susertux/fernweh](https://github.com/susertux/fernweh)** — Doku, Releases, Source, Roadmap (Google Play geplant)
+👉 **[App-Repository: github.com/susertux/fernweh](https://github.com/susertux/fernweh)** — Doku, Releases, Source (FOSS-only: GitHub Releases + Obtainium, kein Play Store)
 
 ## Weitere Projekte
 
