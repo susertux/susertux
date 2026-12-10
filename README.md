@@ -16,7 +16,7 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 </p>
 
 <p align="center">
-  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://img.shields.io/github/v/release/susertux/fernweh?style=for-the-badge&logo=github&label=GitHub%20Release&color=blue" alt="GitHub Release" height="80"></a>
+  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/github-release-badge.svg" alt="GitHub Release" height="80"></a>
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/obtainium-badge.png" alt="Get it on Obtainium" height="80"></a>
 </p>
 
