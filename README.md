@@ -18,6 +18,7 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 <p align="center">
   <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/github-release-badge.svg" alt="GitHub Release" height="80"></a>
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/obtainium-badge.png" alt="Get it on Obtainium" height="80"></a>
+  <a href="https://fdroid.link/#https://fdroid.haustein.cc/repo?fingerprint=06B735F0299A2A6B66717B9D9BF39A2A0507904BA539F1474C2FFB4958706F36"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/fdroid-repo-badge.svg" alt="Add own F-Droid repo" height="80"></a>
 </p>
 
 - **Widget**: nächste Reise mit minutengenauem Countdown, eigenem Hintergrundbild pro Reise, Live-Update alle 30 s
@@ -27,9 +28,10 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 <p align="center">
   <a href="https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/store/screenshots/phone/01-list.png" width="250" alt="Fernweh Screenshot (Phone, Android 17)"></a>
 </p>
-- Updates automatisch via Obtainium: Button oben oder Deep-Link `obtainium://add/https://github.com/susertux/fernweh`
+- Updates automatisch via Obtainium (Button oben) oder über das **eigene F-Droid-Repo**
+  `https://fdroid.haustein.cc/repo` — [Repo & Publish-Prozess](https://github.com/susertux/fernweh-fdroid)
 
-👉 **[App-Repository: github.com/susertux/fernweh](https://github.com/susertux/fernweh)** — Doku, Releases, Source (FOSS-only: GitHub Releases + Obtainium, kein Play Store)
+👉 **[App-Repository: github.com/susertux/fernweh](https://github.com/susertux/fernweh)** — Doku, Releases, Source (FOSS-only: GitHub Releases + Obtainium + eigenes F-Droid-Repo, kein Play Store)
 
 ## Weitere Projekte
 
