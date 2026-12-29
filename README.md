@@ -36,7 +36,7 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 ## Weitere Projekte
 
 - **[haustein.cc](https://haustein.cc)** — persönliche Website (Hugo + Cloudflare Pages) mit interaktiver Leaflet/OpenStreetMap-Reise-Karte aus Immich-GPS-Daten; Security-Fokus (SSL Labs A+, MDN A+, security.txt, strikte CSP)
-- Immich-Hilfstools (Places-Sync, Standort-Tags) und versionierte Backups (Home Assistant, Proxmox) — Details unten
+- Immich Places Sync und versionierte Home-Assistant-Backups — Details unten
 
 ## Wo du mich findest
 
@@ -47,9 +47,7 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 
 - **haustein.cc** – zweisprachige Hugo-Website mit interaktiver Reise-Karte, generiert aus Immich-Fotodaten (GPS-EXIF); SSL Labs A+ (TLS 1.2/1.3 + PQC), MDN Observatory A+, security.txt, strikte CSP.
 - **Immich Places Sync** – wöchentliche Synchronisation besuchter Orte aus der Immich-Instanz per Reverse-Geocoding (Nominatim/OSM); Abhängigkeiten hash-gesperrt, Lint via ruff in CI.
-- **Immich Standort-Tags** – Python-Werkzeug zum Verwalten von Standort-Tags in Immich (88 Unit-Tests, CI-Matrix auf Python 3.14/3.15).
 - **Home Assistant Backup** – versionskontrolliertes Backup der kompletten HA-Konfiguration.
-- **Hardware-Info-Backup** – automatisiertes Backup von Proxmox-VE-Hardware-/Systeminfos mit Drift-Erkennung.
 
 Schwerpunkte: Selfhosting &amp; Homelab (Proxmox VE, Home Assistant, Immich), Python-Automatisierung
 (Fotodaten/Geocoding), statische Websites (Hugo + Cloudflare Pages), Web-Sicherheit (CSP, TLS/PQC),
