@@ -1,0 +1,47 @@
+susertux profile repository — NOTICE
+Copyright 2026 susertux
+
+1. Own content
+
+The own content of this repository in the new release — the profile README.md
+and the own design parts of assets/fernweh-icon.svg and
+assets/fernweh-banner.svg (backgrounds, gradient, texts, positioning, scaling,
+viewport dimensions and the hard-coded white fill) — is licensed under
+Apache License 2.0. See LICENSE (full Apache-2.0 standard text including
+appendix, SHA-256 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30).
+Older tags and releases remain under their original licenses; this notice does
+not relicense them. Third-party material remains under its respective licenses
+and is not relicensed by the Apache-2.0 grant for own content.
+
+2. Third-party material — Material Design Icons "send" (Apache-2.0)
+
+assets/fernweh-icon.svg and assets/fernweh-banner.svg embed the path data of the
+Material Design Icons "send" icon. Each SVG carries an XML comment with the same
+provenance and change notes.
+
+- Upstream repository: https://github.com/google/material-design-icons
+- Pinned upstream commit: 10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7
+- Upstream path: android/content/send/materialiconsround/black/res/drawable/round_send_24.xml
+- Upstream file SHA-256: 454d47d81a846ba1f0b4ff33703fb3fc0cbc7ae0ad6c7adea0ca5771d38360d2
+- License: Apache-2.0. Full upstream license text:
+  licenses/material-design-icons-Apache-2.0.txt
+  SHA-256 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
+- Own changes on top of the upstream icon: icon/banner backgrounds and
+  gradient, hard-coded white fill (upstream theme tint removed),
+  translate/scale positioning, viewport dimensions and the banner texts.
+  The Material path data itself is unchanged.
+
+The Material path remains third-party material under Apache-2.0 and is not
+relicensed by the own-content grant.
+
+3. External references — not part of this repository
+
+README.md hotlinks badges and a screenshot from the separate repository
+https://github.com/susertux/fernweh. All such file references are pinned to the
+verified app main commit 2b8afa7dfb9e8cd3ea01b724a166e5bc5f12b461. Those assets
+belong to the Fernweh app repository and are governed by that repository's own
+license (Apache-2.0 at the pinned commit). Older app tags and releases remain
+under their original licenses. They are not part of this repository and are
+not relicensed by this notice.
+
+No other third-party material is knowingly included in this repository.

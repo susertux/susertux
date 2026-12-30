@@ -1,4 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 240" width="1056" height="240">
+  <!--
+    Gemischte Lizenzzuordnung; Details siehe Root-NOTICE und LICENSE.
+    Drittmaterial: Die Pfaddaten des Material-Design-Icons „send“ unten stammen aus
+    https://github.com/google/material-design-icons, Commit
+    10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7, Upstream-Pfad
+    android/content/send/materialiconsround/black/res/drawable/round_send_24.xml,
+    Upstream-SHA-256 454d47d81a846ba1f0b4ff33703fb3fc0cbc7ae0ad6c7adea0ca5771d38360d2,
+    Lizenz Apache-2.0; Volltext in licenses/material-design-icons-Apache-2.0.txt.
+    Die Pfaddaten sind unverändert und bleiben Drittmaterial unter Apache-2.0;
+    sie werden durch die eigene Apache-2.0-Einräumung nicht umlizenziert.
+    Eigene Anteile (Apache-2.0, Copyright 2026 susertux): Verlaufshintergrund,
+    weiße Füllung (#FFFFFF, Upstream-Tint entfernt), translate/scale-Positionierung,
+    1056×240-Viewport, Font-Stack mit DejaVu-Sans-Fallback sowie die Texte „Fernweh“ und
+    „Reise-Countdown als Home-Screen-Widget · Android · Apache-2.0“. Untertitel und
+    Font-Größe 24 entsprechen dem externen Fernweh-App-Stand
+    2b8afa7dfb9e8cd3ea01b724a166e5bc5f12b461; ältere App-Stände bleiben unter
+    ihren bisherigen Lizenzen.
+  -->
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1E3C72"/>
@@ -9,6 +27,6 @@
   <g transform="translate(48,48) scale(6)">
     <path fill="#FFFFFF" d="M3.4,20.4l17.45,-7.48c0.81,-0.35 0.81,-1.49 0,-1.84L3.4,3.6c-0.66,-0.29 -1.39,0.2 -1.39,0.91L2,9.12c0,0.5 0.37,0.93 0.87,0.99L17,12 2.87,13.88c-0.5,0.07 -0.87,0.5 -0.87,1l0.01,4.61c0,0.71 0.73,1.2 1.39,0.91z"/>
   </g>
-  <text x="240" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF">Fernweh</text>
-  <text x="242" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#BFD3F2">Reise-Countdown als Home-Screen-Widget · Android · MIT</text>
+  <text x="240" y="108" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF">Fernweh</text>
+  <text x="242" y="162" font-family="Segoe UI, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="24" fill="#BFD3F2">Reise-Countdown als Home-Screen-Widget · Android · Apache-2.0</text>
 </svg>
