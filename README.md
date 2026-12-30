@@ -8,17 +8,16 @@ Android-App (Kotlin), die auf dem Homescreen den Countdown bis zur nächsten Rei
 („Noch X Tage · HH:MM") — inklusive Abflugzeit und Hintergrundbild des Reiseziels.
 100 % lokal: kein INTERNET-Permission, kein Tracking. [MIT-Lizenz](https://github.com/susertux/fernweh/blob/main/LICENSE).
 
-<!-- Obtainium-Badge © ImranR98/Obtainium (GPL-3.0); zentrales Asset im App-Repo: susertux/fernweh/main/assets/obtainium-badge.png -->
 <p align="center">
-  <a href="https://github.com/susertux/fernweh/blob/main/LICENSE"><img src="https://img.shields.io/github/license/susertux/fernweh?label=MIT&color=orange" alt="MIT"></a>
-  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://img.shields.io/github/v/release/susertux/fernweh?label=Release&color=blue" alt="Release"></a>
-  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://img.shields.io/github/downloads/susertux/fernweh/total?label=APK&color=brightgreen" alt="APK Downloads"></a>
+  <a href="https://github.com/susertux/fernweh/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/badge-license.svg" alt="Lizenz: MIT" height="80"></a>&nbsp;&nbsp;
+  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/badge-release.svg" alt="Release: v2.0.2" height="80"></a>&nbsp;&nbsp;
+  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/badge-artifacts.svg" alt="Artefakte: APK und AAB" height="80"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/github-release-badge.svg" alt="GitHub Release" height="80"></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/obtainium-badge.png" alt="Get it on Obtainium" height="80"></a>
-  <a href="https://fdroid.link/#https://fdroid.haustein.cc/repo?fingerprint=06B735F0299A2A6B66717B9D9BF39A2A0507904BA539F1474C2FFB4958706F36"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/fdroid-repo-badge.svg" alt="Add own F-Droid repo" height="80"></a>
+  <a href="https://github.com/susertux/fernweh/releases/latest"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/badge-github.svg" alt="Download from GitHub Releases" height="80"></a>&nbsp;&nbsp;
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/susertux/fernweh"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/badge-obtainium.svg" alt="Fernweh mit Obtainium hinzufügen" height="80"></a>&nbsp;&nbsp;
+  <a href="https://fdroid.link/#https://fdroid.haustein.cc/repo?fingerprint=06B735F0299A2A6B66717B9D9BF39A2A0507904BA539F1474C2FFB4958706F36"><img src="https://raw.githubusercontent.com/susertux/fernweh/main/assets/badge-fdroid.svg" alt="Eigenes F-Droid-Repo hinzufügen" height="80"></a>
 </p>
 
 - **Widget**: nächste Reise mit minutengenauem Countdown, eigenem Hintergrundbild pro Reise, Live-Update alle 30 s
